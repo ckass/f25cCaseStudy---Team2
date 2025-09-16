@@ -1,0 +1,136 @@
+##** Jupyter Notebooks **##
+*.DS_Store
+*.ipynb_checkpoints
+
+##** R Files **##
+*.Rproj.user
+*.Rhistory
+*.rda
+*.rds
+
+## Python Files **##
+*.pickle
+*.pkl
+
+##** Other files**##
+**Thumbs.db
+*.zip
+
+## https://reference.wolfram.com/language/guide/TabularAndSpreadsheetFormats.html ##
+## For Wolfram Language & System, but is a good general list
+##**Spreadsheets & Flat Files**##
+*.dat
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.ods
+*.svc
+*.dif
+*.txt 
+
+##**Data Interchange**##
+*.json
+*.xml
+*.ubj
+
+##**Statistical Formats**##
+*.dta
+*.sas7bdat
+*.stx
+*.xpt
+*.sav
+*.zsav
+*.por
+
+##**SQLITE**##
+*.db
+*.sdb
+*.sqlite
+*.db3
+*.s3db
+*.sqlite3
+*.sl3
+*.db2
+*.s2db
+*.sqlite2
+*.sl2
+
+##** Other DB Formats **##
+*.tag
+
+## ** Shape Files**##
+*.shp
+*.shx
+*.dbf
+*.sbn
+*.sbx
+*.fbn
+*.fbx
+*.ain
+*.aih
+*.atx
+*.ixs
+*.mxs
+*.prj
+*.xml
+*.cpg
+
+##** Other Geospatial File Types **##
+##** https://gisgeography.com/gis-formats/ **##
+*.geojson
+*.gml
+*.kml
+*.kmz
+*.gpx
+*.vct
+*.vdc
+*.tab
+*.id
+*.map
+*.ind
+*.osm
+*.dlg
+*.img
+*.asc
+*.tiff
+*.tif
+*.ovr
+*.rst
+*.rdc
+*.bil
+*.bip
+*.bsq
+*.pix
+*.ecw
+*.jp2
+*.sid
+*.sdw
+*.gdb
+*.mdb
+*.gpkg
+*.mbtiles
+*.vmds
+# skip LiDAR File Formats
+# skip CAD File Formats
+*.dem
+*.dt0
+*.dt1
+*.dt2
+*.nc
+*.hdf
+*.grib
+*.mxd
+*.qgs
+*.aprx
+*.qgz
+*.mxt
+*.wor
+*.mws
+*.3dd
+*.sxd
+# skip Cartographic File Formats
+# skip 3D File Formats
+# skip Interchange File Formats
+# skip Indoor Mapping File Formats
+# skip Other GIS File Formats
