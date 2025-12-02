@@ -1,3 +1,3 @@
 Add files for SpIn 4 artifacts here.
 
-DATA MODELING
+DATA MODELING AND FEATURE SELECTION
