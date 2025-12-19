@@ -8,43 +8,53 @@ The U.S. legal and enforcement landscape has increasingly prioritized combating 
 
 ## SpIn Artifact Descriptions
 
-Scripts are ordered by how they must run. 
+Scripts are ordered by how they must run. Run all scripts folder by folder, in SpIn order. 
 
-SpIn_1_Artifacts  
-1. 
-2.
-3.
-4.
-5.
-6.
+**SpIn_1_Artifacts**
+Data Loading
+1. medicare_enrollment_clean.ipynb
+2. CMS_General_Payments_Data_Dict.json
+3. cms_general_payments_filter_raw.ipynb
+5. ownership_payment_clean.ipynb
+6. By_ZCTA.ipynb
+7. By_County.ipynb
+8. Phase_2A_DMEPOS_rfrhpr.ipynb
+9. cms_general_payments_clean.ipynb
+11. oig_leie_clean.ipynb
+12. Phase_2A_DMEPOS_rfrr.ipynb
 
-SpIn_2_Artifacts  
-1. 
-2.
-3.
-4.
-5.
-6.
+**SpIn_2_Artifacts**
+Data Carpentry and Feature Engineering
+1. 'Creating Specialties Table.ipynb'
+2. DMEPOS - by supplier & service datacarpentary.ipynb'
+3. 'DMEPOS - BENE_DEMO.ipynb'
+4. 'DMEPOS-by Supplier datacarpentary.ipynb'
+5. DMEPOS_Amount_stats_explore.ipynb
+6. 'NLP Feature Topic Modeling.ipynb'
+7. rfrhpr_validation.ipynb
+8. rfrr_validation.ipynb
+9. 'Unifying Datasets.ipynb'
 
-SpIn_3_Artifacts  
-1. 
-2.
-3.
-4.
-5.
-6.
+**SpIn_3_Artifacts** 
+Database Setup
+1. B_TEMP_SETUP_I1.ipynb
 
-SpIn_4_Artifacts  
-1. 
-2.
-3.
-4.
-5.
-6.
+**SpIn_4_Artifacts**
+EDA
+1. cms_general_payments_eda.ipynb
+2. oig_leie_eda.ipynb
+3. 'Provider and Supplier.ipynb'
+4. rfrhpr_eda.ipynb
+5. rfrr_eda.ipynb
+6. 'Time Series.ipynb'
+10. DMEPOS-by_supplier_EDA.ipynb
+11. DMEPOS-by_supplier___service_EDA.ipynb
 
-SpIn_5_Artifacts 
-1. 
+**SpIn_5_Artifacts**
+Machine Learning and Feature Selection
+1. 'K Means.ipynb'
+2. 'Local Outlier Factor.ipynb'
 
-
-SpIn_6_Artifacts
+**SpIn_6_Artifacts**
+Final Visuals and Models
 1. 
