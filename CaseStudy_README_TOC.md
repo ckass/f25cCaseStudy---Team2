@@ -12,16 +12,15 @@ Scripts are ordered by how they must run. Run all scripts folder by folder, in S
 
 **SpIn_1_Artifacts**
 Data Loading
-1. medicare_enrollment_clean.ipynb
-2. CMS_General_Payments_Data_Dict.json
-3. cms_general_payments_filter_raw.ipynb
-5. ownership_payment_clean.ipynb
-6. By_ZCTA.ipynb
-7. By_County.ipynb
-8. Phase_2A_DMEPOS_rfrhpr.ipynb
-9. cms_general_payments_clean.ipynb
-11. oig_leie_clean.ipynb
-12. Phase_2A_DMEPOS_rfrr.ipynb
+1. medicare_enrollment_clean.ipynb - Cleaning the Medicare Enrollment Monthly Data
+2. CMS_General_Payments_Data_Dict.json 
+3. ownership_payment_clean.ipynb - Cleaning the CMS Ownership data
+4. By_ZCTA.ipynb - Using the Census API to get location and poverty indicators by ZCTA
+5. By_County.ipynb - using the Census API to get location and poverty indicators by County
+6. Phase_2A_DMEPOS_rfrhpr.ipynb
+7. cms_general_payments_clean.ipynb
+8. oig_leie_clean.ipynb
+9. Phase_2A_DMEPOS_rfrr.ipynb
 
 **SpIn_2_Artifacts**
 Data Carpentry and Feature Engineering
