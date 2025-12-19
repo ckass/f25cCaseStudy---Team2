@@ -25,9 +25,9 @@ Data Loading
 **SpIn_2_Artifacts**
 Data Carpentry and Feature Engineering
 1. 'Creating Specialties Table.ipynb'
-2. DMEPOS - by supplier & service datacarpentary.ipynb'
+2. DMEPOS-Supplier_Service_Datacarpentary.ipynb
 3. 'DMEPOS - BENE_DEMO.ipynb'
-4. 'DMEPOS-by Supplier datacarpentary.ipynb'
+4. DMEPOS-Supplier_Datacarpentary.ipynb
 5. DMEPOS_Amount_stats_explore.ipynb
 6. 'NLP Feature Topic Modeling.ipynb'
 7. rfrhpr_validation.ipynb
@@ -37,17 +37,24 @@ Data Carpentry and Feature Engineering
 **SpIn_3_Artifacts** 
 Database Setup
 1. B_TEMP_SETUP_I1.ipynb
+2. DB_PostgreSQL.ipynb
 
 **SpIn_4_Artifacts**
 EDA
 1. cms_general_payments_eda.ipynb
 2. oig_leie_eda.ipynb
-3. 'Provider and Supplier.ipynb'
+3. Provider_and_Supplier.ipynb
 4. rfrhpr_eda.ipynb
 5. rfrr_eda.ipynb
 6. 'Time Series.ipynb'
-10. DMEPOS-by_supplier_EDA.ipynb
-11. DMEPOS-by_supplier___service_EDA.ipynb
+7. DMEPOS-by_supplier_EDA.ipynb
+8. DMEPOS-by_supplier___service_EDA.ipynb 
+9. RBCS_Grouping.ipynb
+10. Unique_services.ipynb
+11. Providers_and_Supplier_v02.ipynb
+12. Provider_Amount_Metrics.ipynb
+13. DMEPOS_Amount_stats_eda.ipynb
+14. DMEPOS_Amount_stats_explore.ipynb
 
 **SpIn_5_Artifacts**
 Machine Learning and Feature Selection
