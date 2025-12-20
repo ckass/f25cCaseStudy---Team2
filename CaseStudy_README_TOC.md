@@ -28,11 +28,15 @@ Data Carpentry and Feature Engineering
 2. DMEPOS-Supplier_Service_Datacarpentary.ipynb
 3. 'DMEPOS - BENE_DEMO.ipynb'
 4. DMEPOS-Supplier_Datacarpentary.ipynb
-5. DMEPOS_Amount_stats_explore.ipynb
+5. Provider_and_Supplier.ipynb
 6. 'NLP Feature Topic Modeling.ipynb'
 7. rfrhpr_validation.ipynb
 8. rfrr_validation.ipynb
 9. 'Unifying Datasets.ipynb'
+10. Provider_Amount_Metrics.ipynb
+11. Unique_services.ipynb
+12. RBCS_Grouping.ipynb
+13. DMEPOS_Amount_stats_explore.ipynb
 
 **SpIn_3_Artifacts** 
 Database Setup
@@ -43,18 +47,14 @@ Database Setup
 EDA
 1. cms_general_payments_eda.ipynb
 2. oig_leie_eda.ipynb
-3. Provider_and_Supplier.ipynb
-4. rfrhpr_eda.ipynb
-5. rfrr_eda.ipynb
-6. 'Time Series.ipynb'
-7. DMEPOS-by_supplier_EDA.ipynb
-8. DMEPOS-by_supplier___service_EDA.ipynb 
-9. RBCS_Grouping.ipynb
-10. Unique_services.ipynb
-11. Providers_and_Supplier_v02.ipynb
-12. Provider_Amount_Metrics.ipynb
-13. DMEPOS_Amount_stats_eda.ipynb
-14. DMEPOS_Amount_stats_explore.ipynb
+3. rfrhpr_eda.ipynb
+4. rfrr_eda.ipynb
+5. 'Time Series.ipynb'
+6. DMEPOS-by_supplier_EDA.ipynb
+7. DMEPOS-by_supplier___service_EDA.ipynb 
+8. Providers_and_Supplier_v02.ipynb
+9. DMEPOS_Amount_stats_eda.ipynb
+10. DMEPOS_Amount_stats_explore.ipynb
 
 **SpIn_5_Artifacts**
 Machine Learning and Feature Selection
